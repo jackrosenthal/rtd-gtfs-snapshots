@@ -1,0 +1,35 @@
+informed_entity {
+  agency_id: "RTD"
+  route_id: "0B"
+  route_type: 3
+  trip {
+    trip_id: "116031691"
+    route_id: "0B"
+    direction_id: 0
+  }
+}
+informed_entity {
+  agency_id: "RTD"
+  route_id: "0B"
+  route_type: 3
+  trip {
+    trip_id: "116031740"
+    route_id: "0B"
+    direction_id: 1
+  }
+}
+cause: TECHNICAL_PROBLEM
+effect: NO_SERVICE
+header_text {
+  translation {
+    text: "Route 0B Trip 10:34 am from Englewood Station Gate G and 1 other trip cancelled today due to mechanical issue. Check trip status using NextRide, https://rtdden.co/nr. "
+    language: "en"
+  }
+}
+description_text {
+  translation {
+    text: "Affected southbound trips:\r\n10:34 am from Englewood Station Gate G\r\n\nAffected northbound trips:\r\n11:21 am from Highlands Ranch Town Center PnR Gate B"
+    language: "en"
+  }
+}
+severity_level: WARNING
