@@ -1,0 +1,39 @@
+active_period {
+  start: 1798373220
+  end: 1798380240
+}
+informed_entity {
+  agency_id: "RTD"
+  route_id: "103W"
+  route_type: 0
+  trip {
+    trip_id: "116034755"
+    route_id: "103W"
+    direction_id: 0
+  }
+}
+informed_entity {
+  agency_id: "RTD"
+  route_id: "103W"
+  route_type: 0
+  trip {
+    trip_id: "116034800"
+    route_id: "103W"
+    direction_id: 1
+  }
+}
+cause: POLICE_ACTIVITY
+effect: NO_SERVICE
+header_text {
+  translation {
+    text: "W Line Trip 5:07 am from Union Station Track 12 and 1 other trip cancelled today due to police activity. Check trip status using NextRide, https://rtdden.co/nr. "
+    language: "en"
+  }
+}
+description_text {
+  translation {
+    text: "Affected westbound trips:\r\n5:07 am from Union Station Track 12\r\n\nAffected eastbound trips:\r\n6:08 am from Jeffco Government Center Station"
+    language: "en"
+  }
+}
+severity_level: WARNING
