@@ -179,8 +179,11 @@ class Agency:
             feed.ParseFromString(pb_content)
             for entity in feed.entity:
                 if entity.HasField("vehicle") and entity.vehicle.vehicle.label:
+                    # Labels aren't unique.  RTD's A, B, and N Line trains are all
+                    # labeled 1, 2, 3..., so naming files by label drops trains.
+                    vehicle = entity.vehicle.vehicle
                     await tracker.write_if_changed(
-                        self.vehicles_dir / f"{entity.vehicle.vehicle.label}.txtpb",
+                        self.vehicles_dir / f"{vehicle.id or vehicle.label}.txtpb",
                         text_format.MessageToString(entity.vehicle).encode(),
                     )
                 if entity.HasField("alert"):
