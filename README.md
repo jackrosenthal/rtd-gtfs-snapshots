@@ -13,7 +13,7 @@ Structure:
 │   │   ├── alerts
 │   │   │   └── <entity_id>.txtpb
 │   │   └── vehicles
-│   │       └── <vehicle_label>.txtpb
+│   │       └── <vehicle_id>.txtpb
 │   └── static
 │       ├── agency.txt
 │       ├── ...
