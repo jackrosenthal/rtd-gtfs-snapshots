@@ -1,0 +1,39 @@
+active_period {
+  start: 1798841520
+  end: 1798845840
+}
+informed_entity {
+  agency_id: "RTD"
+  route_id: "101C"
+  route_type: 0
+  trip {
+    trip_id: "116060109"
+    route_id: "101C"
+    direction_id: 0
+  }
+}
+informed_entity {
+  agency_id: "RTD"
+  route_id: "101C"
+  route_type: 0
+  trip {
+    trip_id: "116060327"
+    route_id: "101C"
+    direction_id: 1
+  }
+}
+cause: TECHNICAL_PROBLEM
+effect: NO_SERVICE
+header_text {
+  translation {
+    text: "C Line Trip 2:49 pm from Union Station Track 12 and 1 other trip cancelled today due to signal problem. Check trip status using NextRide, https://rtdden.co/nr. "
+    language: "en"
+  }
+}
+description_text {
+  translation {
+    text: "Affected southbound trips:\r\n2:49 pm from Union Station Track 12\r\n\nAffected northbound trips:\r\n3:37 pm from Littleton / Mineral Ave Station"
+    language: "en"
+  }
+}
+severity_level: WARNING
