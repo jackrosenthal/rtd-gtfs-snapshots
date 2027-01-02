@@ -1,0 +1,39 @@
+active_period {
+  start: 1798856100
+  end: 1798862640
+}
+informed_entity {
+  agency_id: "RTD"
+  route_id: "A"
+  route_type: 2
+  trip {
+    trip_id: "116065425"
+    route_id: "A"
+    direction_id: 0
+  }
+}
+informed_entity {
+  agency_id: "RTD"
+  route_id: "A"
+  route_type: 2
+  trip {
+    trip_id: "116065508"
+    route_id: "A"
+    direction_id: 1
+  }
+}
+cause: POLICE_ACTIVITY
+effect: NO_SERVICE
+header_text {
+  translation {
+    text: "A Line Trip 7:15 pm from Union Station Track 1 and 1 other trip cancelled today due to police activity. Check trip status using NextRide, https://rtdden.co/nr. "
+    language: "en"
+  }
+}
+description_text {
+  translation {
+    text: "Affected eastbound trips:\r\n7:15 pm from Union Station Track 1\r\n\nAffected westbound trips:\r\n8:12 pm from Denver Airport Station"
+    language: "en"
+  }
+}
+severity_level: WARNING
